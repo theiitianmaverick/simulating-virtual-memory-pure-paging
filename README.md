@@ -1,19 +1,33 @@
-# Virtual Memory Simulation using Pure Demand Paging
+# Virtual-Memory-Using-Pure-Demand-Paging
 
-Simulation of virtual memory with pure demand paging in C (OS Assignment 8).
+Simulation of Virtual Memory Using Pure Demand Paging
 
-## Files
-- master.c: main process, starts all the others
-- sched.c: scheduler process
-- mmu.c: memory management unit (handles page faults)
-- process.c: simulates a single process
-- result.txt: MMU logs
-- script.sh: helper script
+## Description
 
-## Requirements
-gcc with POSIX and multithreading support (Linux).
+master.c is the main file which starts other processes
+mmu.c is the memory management unit
+process.c is the simulation of a particular process
+makefile contains all the make commands
+results.txt will contain all the mmu logs
 
-## Run
-git clone https://github.com/theiitianmaverick/OS_Assign8_Virtual_Memory
-cd OS_Assign8_Virtual_Memory
-(build commands here)
+## Installation
+
+Install gcc and all the libraries to support multithreading and POSIX in general
+
+## Usage
+
+To run the program, follow the steps below 😊:
+
+```
+git clone https://github.com/theiitianmaverick/simulating-virtual-memory-pure-paging
+cd simulating-virtual-memory-pure-paging
+make all
+```
+
+This will produce all the executables.
+
+## Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+
+Please make sure to update tests as appropriate.
