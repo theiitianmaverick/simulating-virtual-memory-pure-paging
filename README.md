@@ -1,6 +1,6 @@
 # Virtual-Memory-Using-Pure-Demand-Paging
 
-Simulation of Virtual Memory Using Pure Demand Paging. Operating Systems Lab, Spring 2024
+Simulation of Virtual Memory Using Pure Demand Paging.
 
 # Description
 
@@ -28,10 +28,3 @@ Pull requests are welcome. For major changes, please open an issue first
 to discuss what you would like to change.
 
 Please make sure to update tests as appropriate.
-
-## License
-
-[MIT](https://choosealicense.com/licenses/mit/)
-
-
-Original code by mr-195.
